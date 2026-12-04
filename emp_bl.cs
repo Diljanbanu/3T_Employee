@@ -59,5 +59,12 @@ namespace _3T_Employee
             cmd.ExecuteNonQuery();
         }
 
+        //Add Categorys
+        public void insert_comp(string nm, string add, string eml, string mbl, string img)
+        {
+            cmd = new SqlCommand("INSERT INTO Comp_tbl(Comp_Name,Comp_Address,Comp_Email,Comp_Mobile,Comp_Img) values('" + nm + "','" + add + "','" + eml + "','" + mbl + "','" + img + "')", con);
+            cmd.ExecuteNonQuery();
+        }
+
     }
 }
