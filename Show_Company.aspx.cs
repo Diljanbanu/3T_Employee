@@ -26,8 +26,8 @@ namespace _3T_Employee
 
         void FillDataList()
         {
-            con=emp.getcon();
-            da=new SqlDataAdapter("SELECT * FROM Comp_tbl", con);
+            con = emp.getcon();
+            da = new SqlDataAdapter("SELECT * FROM Comp_tbl", con);
             ds = new DataSet();
             da.Fill(ds);
 

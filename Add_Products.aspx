@@ -176,7 +176,7 @@
                 <tr>
                     <td>Company:</td>
                     <td>
-                        <asp:DropDownList ID="ddlCompany" runat="server"></asp:DropDownList>
+                        <asp:DropDownList ID="drpcomp" runat="server"></asp:DropDownList>
                     </td>
                 </tr>
 
@@ -204,21 +204,21 @@
                 <tr>
                     <td>Price:</td>
                     <td>
-                        <asp:TextBox ID="txtProdPrice" runat="server" placeholder="Enter product price"></asp:TextBox>
+                        <asp:TextBox ID="txtpr" runat="server" placeholder="Enter product price"></asp:TextBox>
                     </td>
                 </tr>
 
                 <tr>
                     <td>Weight:</td>
                     <td>
-                        <asp:TextBox ID="txtProdWeight" runat="server" placeholder="Enter product weight"></asp:TextBox>
+                        <asp:TextBox ID="txtw" runat="server" placeholder="Enter product weight"></asp:TextBox>
                     </td>
                 </tr>
 
                 <tr>
                     <td>Color:</td>
                     <td>
-                        <asp:TextBox ID="txtProdColor" runat="server" placeholder="Enter product color"></asp:TextBox>
+                        <asp:TextBox ID="txtclr" runat="server" placeholder="Enter product color"></asp:TextBox>
                     </td>
                 </tr>
 
@@ -231,12 +231,11 @@
 
                 <tr>
                     <td colspan="2">
-                        <asp:Button ID="Button1" runat="server" Text="Submit" />
+                        <asp:Button ID="Button1" runat="server" Text="Submit" OnClick="Button1_Click" />
                     </td>
                 </tr>
             </table>
 
-            <asp:Label ID="Label1" runat="server" CssClass="message"></asp:Label>
         </div>
     </form>
 </body>

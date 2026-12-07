@@ -24,13 +24,13 @@ namespace _3T_Employee
         protected global::System.Web.UI.HtmlControls.HtmlForm form1;
 
         /// <summary>
-        /// ddlCompany control.
+        /// drpcomp control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.DropDownList ddlCompany;
+        protected global::System.Web.UI.WebControls.DropDownList drpcomp;
 
         /// <summary>
         /// txtProdName control.
@@ -60,31 +60,31 @@ namespace _3T_Employee
         protected global::System.Web.UI.WebControls.TextBox txtProdDesc;
 
         /// <summary>
-        /// txtProdPrice control.
+        /// txtpr control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.TextBox txtProdPrice;
+        protected global::System.Web.UI.WebControls.TextBox txtpr;
 
         /// <summary>
-        /// txtProdWeight control.
+        /// txtw control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.TextBox txtProdWeight;
+        protected global::System.Web.UI.WebControls.TextBox txtw;
 
         /// <summary>
-        /// txtProdColor control.
+        /// txtclr control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.TextBox txtProdColor;
+        protected global::System.Web.UI.WebControls.TextBox txtclr;
 
         /// <summary>
         /// flpProdImg control.
@@ -103,14 +103,5 @@ namespace _3T_Employee
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.Button Button1;
-
-        /// <summary>
-        /// Label1 control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.Label Label1;
     }
 }

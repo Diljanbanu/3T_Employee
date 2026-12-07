@@ -145,6 +145,7 @@
   <ItemGroup>
     <Folder Include="comp_image\" />
     <Folder Include="image_upload\" />
+    <Folder Include="products_upload\" />
     <Folder Include="User\" />
   </ItemGroup>
   <PropertyGroup>
