@@ -63,6 +63,15 @@ namespace _3T_Employee
             }
 
         }
+
+        void clear()
+        {
+            txtpnm.Text = "";
+            txtpc.Text = "";
+            txtceml.Text = "";
+            txtcmbl.Text = "";
+
+        }
         protected void Page_Load(object sender, EventArgs e)
         {
             startcon();
@@ -72,7 +81,13 @@ namespace _3T_Employee
 
         protected void Button1_Click(object sender, EventArgs e)
         {
-
-        }
+            if (Button1.Text == "Add Products")
+            {
+                imageupload();
+                emp = new emp_bl();
+                emp.getcon();
+                emp.insert_comp(txtcnm.Text, txtcadd.Text, txtceml.Text, txtcmbl.Text, fnm);
+                clear();
+            }
     }
 }

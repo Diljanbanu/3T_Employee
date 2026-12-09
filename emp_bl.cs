@@ -66,6 +66,11 @@ namespace _3T_Employee
             cmd.ExecuteNonQuery();
         }
 
+        public void insert_pro(string nm, string add, string eml, string mbl, string img)
+        {
+            cmd = new SqlCommand("INSERT INTO Products_tbl(Prod_Name,Prod_Desc,Prod_Price,Prod_Img) values('" + nm + "','" + add + "','" + eml + "','" + mbl + "','" + img + "')", con);
+            cmd.ExecuteNonQuery();
+        }
     }
 
 }

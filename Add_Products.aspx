@@ -183,42 +183,42 @@
                 <tr>
                     <td>Product Name:</td>
                     <td>
-                        <asp:TextBox ID="txtProdName" runat="server" placeholder="Enter product name"></asp:TextBox>
+                        <asp:TextBox ID="txtpnm" runat="server" placeholder="Enter product name"></asp:TextBox>
                     </td>
                 </tr>
 
                 <tr>
                     <td>Product Code:</td>
                     <td>
-                        <asp:TextBox ID="txtProdCode" runat="server" placeholder="Enter product code"></asp:TextBox>
+                        <asp:TextBox ID="txtpode" runat="server" placeholder="Enter product code"></asp:TextBox>
                     </td>
                 </tr>
 
                 <tr>
                     <td>Description:</td>
                     <td>
-                        <asp:TextBox ID="txtProdDesc" runat="server" TextMode="MultiLine" Rows="3" placeholder="Enter product description"></asp:TextBox>
+                        <asp:TextBox ID="txtpdesc" runat="server" TextMode="MultiLine" Rows="3" placeholder="Enter product description"></asp:TextBox>
                     </td>
                 </tr>
 
                 <tr>
                     <td>Price:</td>
                     <td>
-                        <asp:TextBox ID="txtpr" runat="server" placeholder="Enter product price"></asp:TextBox>
+                        <asp:TextBox ID="txtdprs" runat="server" placeholder="Enter product price"></asp:TextBox>
                     </td>
                 </tr>
 
                 <tr>
                     <td>Weight:</td>
                     <td>
-                        <asp:TextBox ID="txtw" runat="server" placeholder="Enter product weight"></asp:TextBox>
+                        <asp:TextBox ID="txtpw" runat="server" placeholder="Enter product weight"></asp:TextBox>
                     </td>
                 </tr>
 
                 <tr>
                     <td>Color:</td>
                     <td>
-                        <asp:TextBox ID="txtclr" runat="server" placeholder="Enter product color"></asp:TextBox>
+                        <asp:TextBox ID="txtpclr" runat="server" placeholder="Enter product color"></asp:TextBox>
                     </td>
                 </tr>
 
@@ -231,7 +231,7 @@
 
                 <tr>
                     <td colspan="2">
-                        <asp:Button ID="Button1" runat="server" Text="Submit" OnClick="Button1_Click" />
+                        <asp:Button ID="Button1" runat="server" Text="Add Products" OnClick="Button1_Click" />
                     </td>
                 </tr>
             </table>

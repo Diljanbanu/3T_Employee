@@ -33,58 +33,58 @@ namespace _3T_Employee
         protected global::System.Web.UI.WebControls.DropDownList drpcomp;
 
         /// <summary>
-        /// txtProdName control.
+        /// txtpnm control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.TextBox txtProdName;
+        protected global::System.Web.UI.WebControls.TextBox txtpnm;
 
         /// <summary>
-        /// txtProdCode control.
+        /// txtpode control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.TextBox txtProdCode;
+        protected global::System.Web.UI.WebControls.TextBox txtpode;
 
         /// <summary>
-        /// txtProdDesc control.
+        /// txtpdesc control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.TextBox txtProdDesc;
+        protected global::System.Web.UI.WebControls.TextBox txtpdesc;
 
         /// <summary>
-        /// txtpr control.
+        /// txtdprs control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.TextBox txtpr;
+        protected global::System.Web.UI.WebControls.TextBox txtdprs;
 
         /// <summary>
-        /// txtw control.
+        /// txtpw control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.TextBox txtw;
+        protected global::System.Web.UI.WebControls.TextBox txtpw;
 
         /// <summary>
-        /// txtclr control.
+        /// txtpclr control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.TextBox txtclr;
+        protected global::System.Web.UI.WebControls.TextBox txtpclr;
 
         /// <summary>
         /// flpProdImg control.
